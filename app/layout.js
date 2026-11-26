@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import Badge from "@/components/Badge";
 import Preloader from "@/components/Preloader";
 import { site } from "@/lib/site";
+import OjdznCredit from "../components/OjdznCredit";
 
 const sans = Inter_Tight({ subsets: ["latin"], variable: "--font-sans" });
 const serif = Instrument_Serif({ weight: "400", style: ["normal", "italic"], subsets: ["latin"], variable: "--font-serif" });
@@ -45,6 +46,7 @@ export default function RootLayout({ children }) {
         <Header />
         <main>{children}</main>
         <Footer />
+        <OjdznCredit from="perfetto" />
         <Badge />
       </body>
     </html>
